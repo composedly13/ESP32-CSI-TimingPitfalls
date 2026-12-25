@@ -20,7 +20,7 @@ placed on a common time grid. This repository examines two empty-room recordings
 
 The recordings are on Hugging Face:
 [TaeyounKim/ESP32-CSI-TimingPitfalls](https://huggingface.co/datasets/TaeyounKim/ESP32-CSI-TimingPitfalls)
-(doi: to be added, CC BY 4.0).
+(doi: [10.57967/hf/12806](https://doi.org/10.57967/hf/12806), CC BY 4.0).
 
 ![Clock steps](docs/clock_steps.png)
 
@@ -160,7 +160,8 @@ dataset.
   title     = {{ESP32-CSI-TimingPitfalls}},
   year      = {2026},
   publisher = {Hugging Face},
-  note      = {doi: to be added}
+  url       = {https://huggingface.co/datasets/TaeyounKim/ESP32-CSI-TimingPitfalls},
+  doi       = {10.57967/hf/12806}
 }
 ```
 

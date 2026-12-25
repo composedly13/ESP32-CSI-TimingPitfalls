@@ -38,6 +38,6 @@ references:
         affiliation: "Hanshin University"
         orcid: "https://orcid.org/0009-0003-3921-6386"
     year: 2026
-    # doi: to be added
+    doi: "10.57967/hf/12806"
     url: "https://huggingface.co/datasets/TaeyounKim/ESP32-CSI-TimingPitfalls"
     license: CC-BY-4.0
