@@ -8,7 +8,7 @@ authors:
     affiliation: "Hanshin University"
     orcid: "https://orcid.org/0009-0003-3921-6386"
 version: "1.0.0"
-# doi and date-released: to be added with the release
+doi: "10.5281/zenodo.25635325"
 license: MIT
 repository-code: "https://github.com/composedly13/ESP32-CSI-TimingPitfalls"
 keywords:

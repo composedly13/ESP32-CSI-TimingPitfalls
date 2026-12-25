@@ -3,6 +3,7 @@
 [![tests](https://github.com/composedly13/ESP32-CSI-TimingPitfalls/actions/workflows/tests.yml/badge.svg)](https://github.com/composedly13/ESP32-CSI-TimingPitfalls/actions/workflows/tests.yml)
 ![python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue)
 [![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25635325.svg)](https://doi.org/10.5281/zenodo.25635325)
 
 Analysis code for the preprint
 
@@ -152,7 +153,9 @@ dataset.
                {Wi-Fi} {CSI}},
   version   = {v1.0.0},
   year      = {2026},
-  note      = {doi: to be added}
+  publisher = {Zenodo},
+  url       = {https://github.com/composedly13/ESP32-CSI-TimingPitfalls},
+  doi       = {10.5281/zenodo.25635325}
 }
 
 @misc{kim2026timingpitfallsdata,
