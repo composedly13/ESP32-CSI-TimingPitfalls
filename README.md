@@ -7,8 +7,8 @@
 
 Analysis code for the preprint
 
-> Taeyoun Kim, "Silent Clock Steps and Zero-Filled Gaps: Two Timing Pitfalls in Multi-Node ESP32 CSI Collection,"
-> preprint, 2026. doi: (to be added)
+> Taeyoun Kim, "Silent SNTP Clock Steps and Spurious Inter-Node Correlation from Zero-Filled Gaps in Multi-Node ESP32
+> Wi-Fi Channel State Information," preprint, 2026. doi: (to be added)
 
 When several ESP32 boards send Wi-Fi channel state information (CSI) to one host, the frames of the boards have to be
 placed on a common time grid. This repository examines two empty-room recordings and shows two problems:
@@ -142,7 +142,7 @@ dataset.
 ```bibtex
 @misc{kim2026timingpitfalls,
   author = {Kim, Taeyoun},
-  title  = {Silent Clock Steps and Zero-Filled Gaps: Two Timing Pitfalls in Multi-Node {ESP32} {CSI} Collection},
+  title  = {Silent {SNTP} Clock Steps and Spurious Inter-Node Correlation from Zero-Filled Gaps in Multi-Node {ESP32} {Wi-Fi} Channel State Information},
   year   = {2026},
   note   = {Preprint, doi: to be added}
 }

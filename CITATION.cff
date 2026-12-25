@@ -20,7 +20,7 @@ keywords:
   - data quality
 preferred-citation:
   type: article
-  title: "Silent Clock Steps and Zero-Filled Gaps: Two Timing Pitfalls in Multi-Node ESP32 CSI Collection"
+  title: "Silent SNTP Clock Steps and Spurious Inter-Node Correlation from Zero-Filled Gaps in Multi-Node ESP32 Wi-Fi Channel State Information"
   authors:
     - family-names: Kim
       given-names: Taeyoun
