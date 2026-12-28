@@ -28,7 +28,10 @@ preferred-citation:
       orcid: "https://orcid.org/0009-0003-3921-6386"
   year: 2026
   status: preprint
-  # doi: to be added
+  doi: "10.20944/preprints202612.2952.v1"
+  url: "https://www.preprints.org/manuscript/202612.2952/v1"
+  publisher:
+    name: "Preprints.org"
 references:
   - type: data
     title: "ESP32-CSI-TimingPitfalls"

@@ -8,7 +8,7 @@
 Analysis code for the preprint
 
 > Taeyoun Kim, "Silent SNTP Clock Steps and Spurious Inter-Node Correlation from Zero-Filled Gaps in Multi-Node ESP32
-> Wi-Fi Channel State Information," preprint, 2026. doi: (to be added)
+> Wi-Fi Channel State Information," Preprints.org, 2026. doi: [10.20944/preprints202612.2952.v1](https://doi.org/10.20944/preprints202612.2952.v1)
 
 When several ESP32 boards send Wi-Fi channel state information (CSI) to one host, the frames of the boards have to be
 placed on a common time grid. This repository examines two empty-room recordings and shows two problems:
@@ -144,7 +144,9 @@ dataset.
   author = {Kim, Taeyoun},
   title  = {Silent {SNTP} Clock Steps and Spurious Inter-Node Correlation from Zero-Filled Gaps in Multi-Node {ESP32} {Wi-Fi} Channel State Information},
   year   = {2026},
-  note   = {Preprint, doi: to be added}
+  publisher = {Preprints.org},
+  note   = {Preprint},
+  doi    = {10.20944/preprints202612.2952.v1}
 }
 
 @software{kim2026timingpitfallscode,
