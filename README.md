@@ -12,7 +12,7 @@ Analysis code for the preprint
 
 Video explanation (6 min, no background in Wi-Fi needed):
 
-<a href="https://www.youtube.com/watch?v=t6y8Z1N7fPc"><img src="https://img.youtube.com/vi/t6y8Z1N7fPc/hqdefault.jpg" width="480" alt="Video: Why Four Wi-Fi Sensors Agreed in an Empty Room"></a>
+<a href="https://www.youtube.com/watch?v=t6y8Z1N7fPc"><img src="https://i.ytimg.com/vi/t6y8Z1N7fPc/maxresdefault.jpg" width="480" alt="Video: Why Four Wi-Fi Sensors Agreed in an Empty Room"></a>
 
 When several ESP32 boards send Wi-Fi channel state information (CSI) to one host, the frames of the boards have to be
 placed on a common time grid. This repository examines two empty-room recordings and shows two problems:
