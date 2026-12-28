@@ -3,14 +3,16 @@
 [![tests](https://github.com/composedly13/ESP32-CSI-TimingPitfalls/actions/workflows/tests.yml/badge.svg)](https://github.com/composedly13/ESP32-CSI-TimingPitfalls/actions/workflows/tests.yml)
 ![python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue)
 [![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25635325.svg)](https://doi.org/10.5281/zenodo.25635325)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25635325-blue)](https://doi.org/10.5281/zenodo.25635325)
 
 Analysis code for the preprint
 
 > Taeyoun Kim, "Silent SNTP Clock Steps and Spurious Inter-Node Correlation from Zero-Filled Gaps in Multi-Node ESP32
 > Wi-Fi Channel State Information," Preprints.org, 2026. doi: [10.20944/preprints202612.2952.v1](https://doi.org/10.20944/preprints202612.2952.v1)
 
-Video explanation (6 min, no background in Wi-Fi needed): [YouTube](https://www.youtube.com/watch?v=t6y8Z1N7fPc)
+Video explanation (6 min, no background in Wi-Fi needed):
+
+<a href="https://www.youtube.com/watch?v=t6y8Z1N7fPc"><img src="https://img.youtube.com/vi/t6y8Z1N7fPc/hqdefault.jpg" width="480" alt="Video: Why Four Wi-Fi Sensors Agreed in an Empty Room"></a>
 
 When several ESP32 boards send Wi-Fi channel state information (CSI) to one host, the frames of the boards have to be
 placed on a common time grid. This repository examines two empty-room recordings and shows two problems:
